@@ -1,0 +1,28 @@
+[
+  {
+    "scenario": "Missing email",
+    "payload": {
+      "name": "Raghavendra",
+      "username": "raghu"
+    },
+    "expectedStatus": 400
+  },
+  {
+    "scenario": "Empty name",
+    "payload": {
+      "name": "",
+      "username": "raghu",
+      "email": "raghu@example.com"
+    },
+    "expectedStatus": 400
+  },
+  {
+    "scenario": "Invalid email",
+    "payload": {
+      "name": "Raghavendra",
+      "username": "raghu",
+      "email": "invalid-email"
+    },
+    "expectedStatus": 400
+  }
+]

@@ -1,0 +1,9 @@
+[
+    {
+        "scenario": "Invalid content type",
+        "headers": {
+            "Content-Type": "text/plain"
+        },
+        "expectedStatus": 415
+    }
+]
