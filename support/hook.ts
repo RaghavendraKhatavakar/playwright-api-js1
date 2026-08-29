@@ -7,7 +7,7 @@ import 'dotenv/config';
 Before(async function (this: CustomWorld) {
 
     this.request = await playwrightRequest.newContext({
-        baseURL: process.env.API_BASE_URL
+        baseURL: pro.env.API_BASE_URL
     });
 
 });
