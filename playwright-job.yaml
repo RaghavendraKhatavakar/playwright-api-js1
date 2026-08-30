@@ -1,0 +1,15 @@
+apiVersion: batch/v1
+
+kind: Job
+
+metadata:
+  name: playwright-api-tests
+
+spec:
+  backoffLimit: 3
+  template:
+    spec:
+      containers:
+        - name: playwright-api-tests
+          image: raghavendra625/playwright-api-tests:1.0
+      restartPolicy: Never
