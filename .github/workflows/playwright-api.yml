@@ -23,5 +23,5 @@ jobs:
         run: npx playwright test
 
       - name: Build Docker image
-        run: docker build -t raghavendra625/playwright-api-tests:1.1 .
+        run: docker build -t raghavendra625/playwright-api-tests:1.0 .
 
