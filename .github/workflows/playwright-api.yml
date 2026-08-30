@@ -22,6 +22,11 @@ jobs:
       - name: Run Playwright API tests
         run: npx playwright test
 
+      - name: Check project files
+        run: |
+          pwd
+          ls -la
+
       - name: Build Docker image
         run: docker build -t raghavendra625/playwright-api-tests:1.0 .
 
